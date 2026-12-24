@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h2>ZERO ROOM</h2>
+    <nav>
+      <a href="menu.html" class="btn active">Меню</a>
+      <a href="cart.html" class="btn">Корзина</a>
+      <a href="status.html" class="btn">Статус заказа</a>
+      <a href="booking.html" class="btn">Бронь стола</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Меню</h1>
+
+    <h2>Горячее</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="img/carbonara.avif" alt="Паста Карбонара">
+        <h3>Паста Карбонара</h3>
+        <p>Классическая паста с беконом, пармезаном и соусом.</p>
+        <button class="btn active" onclick="addToCart('Паста Карбонара', 1900)">1900 ₸ — в корзину</button>
+      </div>
+      <div class="card">
+        <img src="img/burger.avif" alt="Бургер Классик">
+        <h3>Бургер Классик</h3>
+        <p>Сочная двойная котлета, сыр чеддер, овощи и фирменный соус.</p>
+        <button class="btn active" onclick="addToCart('Бургер Классик', 2100)">2100 ₸ — в корзину</button>
+      </div>
+      <div class="card">
+        <img src="img/ribeye.avif" alt="Стейк Рибай">
+        <h3>Стейк Рибай</h3>
+        <p>Мясо на гриле с томатами, соусом BBQ и картофелем фри.</p>
+        <button class="btn active" onclick="addToCart('Стейк Рибай', 5400)">5400 ₸ — в корзину</button>
+      </div>
+      <div class="card">
+        <img src="img/pizza.jpeg" alt="Пицца Маргарита">
+        <h3>Пицца Маргарита</h3>
+        <p>Тонкое тесто, томатный соус, моцарелла и базилик.</p>
+        <button class="btn active" onclick="addToCart('Пицца Маргарита', 2800)">2800 ₸ — в корзину</button>
+      </div>
+      <div class="card">
+        <img src="img/tomyum.jpeg" alt="Том Ям">
+        <h3>Том Ям</h3>
+        <p>Острый тайский суп с креветками и грибами.</p>
+        <button class="btn active" onclick="addToCart('Том Ям', 2400)">2400 ₸ — в корзину</button>
+      </div>
+    </div>
+
+    <h2>Закуски</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="img/salad.avif" alt="Свежий салат">
+        <h3>Свежий салат</h3>
+        <p>Боул с тофу, свежими овощами, кукурузой и яйцами.</p>
+        <button class="btn active" onclick="addToCart('Свежий салат', 1600)">1600 ₸ — в корзину</button>
+      </div>
+      <div class="card">
+        <img src="img/fries.jpeg" alt="Картофель фри">
+        <h3>Картофель фри</h3>
+        <p>Хрустящий картофель с солью и соусом.</p>
+        <button class="btn active" onclick="addToCart('Картофель фри', 900)">900 ₸ — в корзину</button>
+      </div>
+    </div>
+
+    <h2>Напитки</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="img/lemonade.avif" alt="Фирменный Лимонад">
+        <h3>Фирменный Лимонад</h3>
+        <p>Освежающий цитрусовый лимонад с лаймом, мятой и льдом.</p>
+        <button class="btn active" onclick="addToCart('Фирменный Лимонад', 850)">850 ₸ — в корзину</button>
+      </div>
+      <div class="card">
+        <img src="img/iced-latte.avif" alt="Айс Латте">
+        <h3>Айс Латте</h3>
+        <p>Холодный кофе с молоком и льдом.</p>
+        <button class="btn active" onclick="addToCart('Айс Латте', 1300)">1300 ₸ — в корзину</button>
+      </div>
+      <div class="card">
+        <img src="img/cappuccino.jpeg" alt="Капучино">
+        <h3>Капучино</h3>
+        <p>Эспрессо с молоком и густой молочной пенкой.</p>
+        <button class="btn active" onclick="addToCart('Капучино', 1100)">1100 ₸ — в корзину</button>
+      </div>
+    </div>
+
+    <h2>Десерты</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="img/cheesecake.jpeg" alt="Чизкейк">
+        <h3>Чизкейк</h3>
+        <p>Нежный сливочный чизкейк с ягодным соусом.</p>
+        <button class="btn active" onclick="addToCart('Чизкейк', 1500)">1500 ₸ — в корзину</button>
+      </div>
+      <div class="card">
+        <img src="img/tiramisu.jpeg" alt="Тирамису">
+        <h3>Тирамису</h3>
+        <p>Итальянский десерт с маскарпоне и кофе.</p>
+        <button class="btn active" onclick="addToCart('Тирамису', 1700)">1700 ₸ — в корзину</button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
